@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>$title - Joey Blog</title>
+<style>
+$styles
+</style>
+</head>
+<body>
+<header class="jb-nav">
+  <div class="jb-frame">
+    <a class="jb-brand" href="https://joeyblog.net/">
+      <img src="https://images.joeyblog.net/1.svg" alt="" width="26" height="26">
+      Joey Blog
+    </a>
+  </div>
+</header>
+<div class="jb-frame jb-content">
+  <section class="jb-message" aria-labelledby="jb-title">
+    <p class="jb-code">$label</p>
+    <h1 id="jb-title">$title。<span>$subtitle</span></h1>
+$widget
+    <p class="jb-hint">$hint</p>
+    <div class="jb-actions">
+$primary
+      <a class="jb-button" href="https://www.youtube.com/@joeyblog">YouTube 频道</a>
+    </div>
+  </section>
+</div>
+<footer class="jb-footer jb-frame">
+  <div class="jb-footer-inner">
+    <span>© Joey Blog</span>
+    <span class="jb-ray">Ray ID <code>::RAY_ID::</code></span>
+    <a href="mailto:admin@jhb.ovh">联系站长</a>
+  </div>
+  <details class="jb-details">
+    <summary>连接详情</summary>
+    <dl>
+      <dt>IP 地址</dt>
+      <dd><code>::CLIENT_IP::</code></dd>
+$region
+    </dl>
+  </details>
+</footer>
+</body>
+</html>

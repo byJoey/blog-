@@ -1,0 +1,209 @@
+:root {
+  color-scheme: light dark;
+  --jb-bg: #f5f5f7;
+  --jb-surface: #fff;
+  --jb-ink: #1d1d1f;
+  --jb-muted: #6e6e73;
+  --jb-line: #d2d2d7;
+  --jb-hair: rgba(0, 0, 0, .08);
+  --jb-blue: #0066cc;
+  --jb-button-ink: #fff;
+  --jb-nav: rgba(251, 251, 253, .82);
+  --jb-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --jb-bg: #000;
+    --jb-surface: #1d1d1f;
+    --jb-ink: #f5f5f7;
+    --jb-muted: #a1a1a6;
+    --jb-line: #424245;
+    --jb-hair: rgba(255, 255, 255, .12);
+    --jb-blue: #2997ff;
+    --jb-button-ink: #111;
+    --jb-nav: rgba(22, 22, 23, .8);
+  }
+}
+html body {
+  margin: 0;
+  background: var(--jb-bg);
+  color: var(--jb-ink);
+  font: 16px/1.6 var(--jb-font);
+  -webkit-font-smoothing: antialiased;
+}
+.jb-frame {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1180px;
+  margin-inline: auto;
+  padding-inline: 22px;
+}
+.jb-nav {
+  background: var(--jb-nav);
+  border-bottom: 1px solid var(--jb-hair);
+}
+.jb-nav .jb-frame {
+  min-height: 51px;
+  display: flex;
+  align-items: center;
+}
+.jb-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  color: var(--jb-ink);
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+}
+.jb-brand img {
+  display: block;
+  border-radius: 50%;
+}
+.jb-content {
+  padding-block: 96px 72px;
+}
+.jb-message {
+  max-width: 760px;
+}
+.jb-message .jb-code {
+  margin: 0 0 14px;
+  color: var(--jb-muted);
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: .15em;
+}
+.jb-message #jb-title {
+  margin: 0;
+  color: var(--jb-ink);
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -.015em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+#jb-title span {
+  color: var(--jb-muted);
+}
+.jb-widget {
+  margin-block-start: 28px;
+  max-width: 640px;
+}
+.jb-widget-error {
+  box-sizing: border-box;
+  padding: 16px 20px;
+  border: 1px solid var(--jb-hair);
+  border-radius: 12px;
+  background: var(--jb-surface);
+  overflow-wrap: anywhere;
+}
+.jb-widget-error :is(h1, h2, h3) {
+  font-size: 18px;
+  line-height: 1.4;
+  margin: 0;
+}
+.jb-widget-error :is(p, ul) {
+  margin-block: 8px 0;
+}
+.jb-hint {
+  max-width: 540px;
+  margin: 20px 0 0;
+  color: var(--jb-muted);
+  text-wrap: pretty;
+}
+.jb-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-block-start: 26px;
+}
+.jb-actions .jb-button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding-inline: 18px;
+  border: 1px solid var(--jb-line);
+  border-radius: 999px;
+  background: var(--jb-surface);
+  color: var(--jb-ink);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+}
+.jb-actions .jb-button-primary {
+  border-color: var(--jb-blue);
+  background: var(--jb-blue);
+  color: var(--jb-button-ink);
+}
+.jb-actions .jb-button:hover {
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+.jb-brand:focus-visible,
+.jb-button:focus-visible,
+.jb-footer a:focus-visible,
+.jb-details summary:focus-visible {
+  outline: 2px solid var(--jb-blue);
+  outline-offset: 3px;
+}
+.jb-footer {
+  padding-block: 18px 36px;
+  border-top: 1px solid var(--jb-hair);
+  color: var(--jb-muted);
+  font-size: 13px;
+}
+.jb-footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 20px;
+}
+.jb-footer a,
+.jb-widget-error a {
+  color: var(--jb-blue);
+  text-underline-offset: .18em;
+}
+.jb-footer code {
+  color: var(--jb-ink);
+  overflow-wrap: anywhere;
+}
+.jb-details {
+  margin-block-start: 8px;
+}
+.jb-details summary {
+  width: fit-content;
+  cursor: pointer;
+}
+.jb-details dl {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 2px 12px;
+  margin-block: 6px 0;
+}
+.jb-details dd {
+  margin: 0;
+}
+@media (max-width: 899px) {
+  .jb-frame {
+    padding-inline: 16px;
+  }
+  .jb-content {
+    padding-block: 48px 42px;
+  }
+  .jb-message #jb-title {
+    font-size: 32px;
+    line-height: 1.2;
+  }
+}
+@media (max-width: 340px) {
+  .jb-frame {
+    padding-inline: 10px;
+  }
+  .jb-message #jb-title {
+    font-size: 28px;
+  }
+}
