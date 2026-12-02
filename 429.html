@@ -85,7 +85,7 @@ html body {
 .jb-message #jb-title {
   margin: 0;
   color: var(--jb-ink);
-  font-size: 48px;
+  font-size: 40px;
   font-weight: 600;
   line-height: 1.15;
   letter-spacing: -.015em;
@@ -93,6 +93,12 @@ html body {
   overflow-wrap: anywhere;
 }
 #jb-title span {
+  display: block;
+  margin-top: 12px;
+  font-size: 20px;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
   color: var(--jb-muted);
 }
 .jb-widget {
@@ -229,7 +235,7 @@ html body {
 <div class="jb-frame jb-content">
   <section class="jb-message" aria-labelledby="jb-title">
     <p class="jb-code">请求受限 · 429</p>
-    <h1 id="jb-title">请求太频繁了。<span>稍等一会儿再试。</span></h1>
+    <h1 id="jb-title">请求太频繁了<span>稍等一会儿再试。</span></h1>
 
     <p class="jb-hint">等几分钟后，再刷新原页面。</p>
     <div class="jb-actions">

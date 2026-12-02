@@ -85,7 +85,7 @@ html body {
 .jb-message #jb-title {
   margin: 0;
   color: var(--jb-ink);
-  font-size: 48px;
+  font-size: 40px;
   font-weight: 600;
   line-height: 1.15;
   letter-spacing: -.015em;
@@ -93,6 +93,12 @@ html body {
   overflow-wrap: anywhere;
 }
 #jb-title span {
+  display: block;
+  margin-top: 12px;
+  font-size: 20px;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
   color: var(--jb-muted);
 }
 .jb-widget {
@@ -229,7 +235,7 @@ html body {
 <div class="jb-frame jb-content">
   <section class="jb-message" aria-labelledby="jb-title">
     <p class="jb-code">连接错误 · 1XXX</p>
-    <h1 id="jb-title">暂时无法连接。<span>Cloudflare 遇到了连接或配置错误。</span></h1>
+    <h1 id="jb-title">暂时无法连接<span>Cloudflare 遇到了连接或配置错误。</span></h1>
     <div class="jb-widget jb-widget-error">::CLOUDFLARE_ERROR_1000S_BOX::</div>
     <p class="jb-hint">如果问题一直存在，请把页面下方的 Ray ID 发给站长。</p>
     <div class="jb-actions">

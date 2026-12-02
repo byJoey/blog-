@@ -85,7 +85,7 @@ html body {
 .jb-message #jb-title {
   margin: 0;
   color: var(--jb-ink);
-  font-size: 48px;
+  font-size: 40px;
   font-weight: 600;
   line-height: 1.15;
   letter-spacing: -.015em;
@@ -93,6 +93,12 @@ html body {
   overflow-wrap: anywhere;
 }
 #jb-title span {
+  display: block;
+  margin-top: 12px;
+  font-size: 20px;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
   color: var(--jb-muted);
 }
 .jb-widget {
@@ -229,7 +235,7 @@ html body {
 <div class="jb-frame jb-content">
   <section class="jb-message" aria-labelledby="jb-title">
     <p class="jb-code">安全检查</p>
-    <h1 id="jb-title">此连接需要验证。<span>完成后即可继续。</span></h1>
+    <h1 id="jb-title">此连接需要验证<span>完成后即可继续。</span></h1>
     <div class="jb-widget">::CAPTCHA_BOX::</div>
     <p class="jb-hint">请按验证组件里的提示操作。</p>
     <div class="jb-actions">

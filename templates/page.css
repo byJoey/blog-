@@ -77,7 +77,7 @@ html body {
 .jb-message #jb-title {
   margin: 0;
   color: var(--jb-ink);
-  font-size: 48px;
+  font-size: 40px;
   font-weight: 600;
   line-height: 1.15;
   letter-spacing: -.015em;
@@ -85,6 +85,12 @@ html body {
   overflow-wrap: anywhere;
 }
 #jb-title span {
+  display: block;
+  margin-top: 12px;
+  font-size: 20px;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
   color: var(--jb-muted);
 }
 .jb-widget {
